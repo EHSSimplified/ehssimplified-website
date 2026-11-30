@@ -1,16 +1,19 @@
 # EHS Simplified — home of Agentic EHS
 > CSP-led safety for leaders who got handed safety on top of their day job. Agentic EHS is EHS software that drafts written safety programs, training, inspections and a daily safety plan, with a Certified Safety Professional (CSP) checking the work and on call. Plans from $449/month, all software included, 14-day free trial.
 
+Last updated: 2026-11-30
+
 EHS Simplified, LLC is led by Aaron Leff, CSP (25+ years in EHS). Its software, Agentic EHS, serves companies from a single small shop to several sites: the operations, HR or plant manager or owner who carries safety duties without a safety background, the in-house safety professional running a department of one, and multi-site companies. Nothing the AI drafts is final until a named person approves it.
 
 ## Pages
 - Homepage: https://www.ehssimplified.com/
-- FAQ: https://www.ehssimplified.com/faq.html
-- Plans & Pricing: https://www.ehssimplified.com/plans.html
-- Who It's For: https://www.ehssimplified.com/industries.html
-- Client Testimonials: https://www.ehssimplified.com/testimonials.html
-- Safety Resources & Blog: https://www.ehssimplified.com/blog.html
-- About Aaron Leff, CSP: https://www.ehssimplified.com/about.html
+- Free EHS Gap Assessment (6 minutes): https://www.ehssimplified.com/gap-assessment
+- Plans & Pricing: https://www.ehssimplified.com/plans
+- FAQ: https://www.ehssimplified.com/faq
+- Who It's For: https://www.ehssimplified.com/industries
+- Client Testimonials: https://www.ehssimplified.com/testimonials
+- Safety Resources & Blog: https://www.ehssimplified.com/blog
+- About Aaron Leff, CSP: https://www.ehssimplified.com/about
 
 ## Blog Posts
 - [Is a Propane Forklift Safe Indoors in Winter?](https://www.ehssimplified.com/blog/2026-11-29-propane-forklift-indoors-winter-carbon-monoxide)
