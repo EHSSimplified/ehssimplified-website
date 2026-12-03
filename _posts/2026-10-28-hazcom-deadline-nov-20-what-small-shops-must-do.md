@@ -89,4 +89,4 @@ Mixtures. The employer deadline to update labels, the program and training for m
 
 ## Need a hand getting caught up?
 
-Agentic EHS keeps your SDS library, written programs and training records in one place, with a Certified Safety Professional checking the work and on call. If you'd like me to review your SDSs, labels and written program with you, [book a 30-minute call](https://calendly.com/aaron-leff-ehssimplified/15min). If you'd rather look around first, [try the demo](https://demo.agentic-ehs.com). No sign-up needed.
+Agentic EHS keeps your SDS library, written programs and training records in one place, with a Certified Safety Professional checking the work and on call. If you'd like me to review your SDSs, labels and written program with you, [book a 30-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting). If you'd rather look around first, [try the demo](https://demo.agentic-ehs.com). No sign-up needed.
