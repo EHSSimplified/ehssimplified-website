@@ -129,7 +129,7 @@ function generatePostHtml(frontmatter, body, slug) {
     <li><a href="/blog.html" class="active">Blog</a></li>
     <li><a href="/about.html">About</a></li>
     <li><a href="https://demo.agentic-ehs.com" target="_blank" rel="noopener">Demo</a></li>
-    <li><a href="https://calendly.com/aaron-leff-ehssimplified/30min" target="_blank" class="nav-cta">Schedule a Call</a></li>
+    <li><a href="https://calendly.com/aaron-leff-ehssimplified/15min" target="_blank" class="nav-cta">Schedule a Call</a></li>
   </ul>
 </nav>
 
@@ -178,7 +178,7 @@ function generatePostHtml(frontmatter, body, slug) {
         <a href="/plans.html">Training &amp; inspections</a>
         <a href="/plans.html">Ergonomic assessments</a>
         <a href="/plans.html">CSP time every month</a>
-        <a href="https://calendly.com/aaron-leff-ehssimplified/30min" target="_blank" rel="noopener">On-site projects</a>
+        <a href="https://calendly.com/aaron-leff-ehssimplified/15min" target="_blank" rel="noopener">On-site projects</a>
       </div>
       <div class="footer-col">
         <h4>Industries</h4>
