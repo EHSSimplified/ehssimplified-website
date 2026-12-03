@@ -82,7 +82,7 @@ Start with our free **Safety Culture Self-Assessment** — a short, no-obligatio
 
 Want to see how Agentic EHS keeps inspections, SDS access and training in one place between outside audits? **[Try the free demo →](https://demo.agentic-ehs.com)**
 
-Want a CSP with 25 years of in-house manufacturing experience to walk your floor directly? **[Schedule a consult with Aaron →](https://calendly.com/aaron-leff-ehssimplified/30min)**
+Want a CSP with 25 years of in-house manufacturing experience to walk your floor directly? **[Schedule a consult with Aaron →](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting)**
 
 - - -
 

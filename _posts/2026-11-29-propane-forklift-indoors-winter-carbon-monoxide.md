@@ -69,4 +69,4 @@ Get them to fresh air. Shut down fuel-burning equipment. Call 911 for anyone con
 
 When a plant seals up for winter, the first two things I check are the forklift service tickets and the airflow. Both are cheap to fix before someone gets sick.
 
-If you'd like a second set of eyes, [book a 30-minute call](https://calendly.com/aaron-leff-ehssimplified/30min). Not sure where your gaps are? Take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also put forklift tune-ups and CO checks on your [compliance calendar](https://www.ehssimplified.com/plans.html) so they don't slip.
+If you'd like a second set of eyes, [book a 30-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting). Not sure where your gaps are? Take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also put forklift tune-ups and CO checks on your [compliance calendar](https://www.ehssimplified.com/plans.html) so they don't slip.

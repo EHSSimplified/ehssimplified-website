@@ -71,4 +71,4 @@ Essentials and Professional cover one site. Multi-site covers up to five, and En
 
 ## See it for yourself
 
-[Try the Agentic EHS demo](https://demo.agentic-ehs.com) and play the owner, the safety lead, a supervisor or a machine operator. When you're ready, [start a 14-day free trial](https://app.agentic-ehs.com/start). If you'd rather talk it through first, [book a 15-minute call with me](https://calendly.com/aaron-leff-ehssimplified/30min).
+[Try the Agentic EHS demo](https://demo.agentic-ehs.com) and play the owner, the safety lead, a supervisor or a machine operator. When you're ready, [start a 14-day free trial](https://app.agentic-ehs.com/start). If you'd rather talk it through first, [book a 15-minute call with me](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting).
