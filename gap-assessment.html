@@ -195,9 +195,9 @@
   var PROFIT_MARGIN = 0.08;           // used for "sales needed to cover" figure
 
   var PLANS = {
-    "Essentials":   {price:"$449", per:"/mo", sites:"1 site", seats:"3 manager seats", csp:"1 CSP hour/month", resp:"CSP response within 2 business days"},
-    "Professional": {price:"$849", per:"/mo", sites:"1 site", seats:"10 manager seats", csp:"2 CSP hours/month", resp:"CSP response by the next business day"},
-    "Multi-site":   {price:"$1,695", per:"/mo", sites:"Up to 5 sites", seats:"25 manager seats", csp:"4 CSP hours/month", resp:"Same-business-day CSP response"},
+    "Essentials":   {price:"$449", per:"/mo", sites:"1 site", seats:"3 safety lead seats", csp:"1 CSP hour/month", resp:"CSP response within 2 business days"},
+    "Professional": {price:"$849", per:"/mo", sites:"1 site", seats:"10 safety lead seats", csp:"2 CSP hours/month", resp:"CSP response by the next business day"},
+    "Multi-site":   {price:"$1,695", per:"/mo", sites:"Up to 5 sites", seats:"25 safety lead seats", csp:"4 CSP hours/month", resp:"Same-business-day CSP response"},
     "Enterprise":   {price:"Custom", per:"", sites:"More than 5 sites", seats:"Seats sized to your team", csp:"Dedicated CSP", resp:"Agreed response times, setup and team training"}
   };
 
@@ -337,7 +337,7 @@
       '</div>' +
       '<div class="field"><label class="lbl" for="naics">What\'s your NAICS code? (optional)</label><input type="text" id="naics" inputmode="numeric" maxlength="6" placeholder="e.g. 332710" value="'+esc(profile.naics)+'"><div class="hint">Skip it if you don\'t know it. Your accountant can find it on your business tax return.</div></div>' +
       '<div class="field"><label class="lbl">How many permanent locations do you operate?</label>' + segHtml("sites",[["1","1"],["2","2"],["3-5","3 to 5"],["6+","6 or more"]],profile.sites) + '<div class="hint">Count your own shops, plants, warehouses and yards. Don\'t count customer job sites.</div></div>' +
-      '<div class="field"><label class="lbl">How many supervisors and managers need safety access?</label>' + segHtml("seats",[["1-3","1 to 3"],["4-10","4 to 10"],["11-25","11 to 25"],["26+","26 or more"]],profile.seats) + '</div>' +
+      '<div class="field"><label class="lbl">How many people lead safety (managers, supervisors, foremen, senior techs)?</label>' + segHtml("seats",[["1-3","1 to 3"],["4-10","4 to 10"],["11-25","11 to 25"],["26+","26 or more"]],profile.seats) + '</div>' +
       '<div class="field"><label class="lbl">Who runs safety today?</label>' + segHtml("owner",[["pro","A dedicated EHS pro"],["parttime","Owner, Operations or HR"],["nobody","Honestly, no one"]],profile.owner) + '</div>' +
       '<div class="field"><label class="lbl">In the last 12 months, how many work injuries needed more than first aid, or caused missed work or light duty?</label>' + segHtml("recordables",[["0","0"],["1","1"],["2-3","2 to 3"],["4+","4 or more"],["unsure","Not sure"]],profile.recordables) + '<div class="hint">Count injuries that needed stitches, prescription medicine or a doctor\'s work restrictions. Don\'t count bandages, ice packs or over-the-counter pain relievers.</div></div>';
   }
@@ -473,10 +473,10 @@
 
     // Plan fit
     var seats = profile.seats, sites = profile.sites, plan="Essentials", why=[];
-    if(sites==="6+" || seats==="26+"){ plan="Enterprise"; why.push(sites==="6+" ? "You run more than 5 locations." : "You need more than 25 manager seats."); }
-    else if(sites==="2" || sites==="3-5" || seats==="11-25"){ plan="Multi-site"; why.push(sites!=="1" && sites ? "Multi-site covers 2 to 5 locations." : "You need 11 to 25 manager seats."); }
-    else if(seats==="4-10"){ plan="Professional"; why.push("You need more than 3 manager seats."); }
-    else { why.push("One site with up to 3 managers fits Essentials."); }
+    if(sites==="6+" || seats==="26+"){ plan="Enterprise"; why.push(sites==="6+" ? "You run more than 5 locations." : "You need more than 25 safety lead seats."); }
+    else if(sites==="2" || sites==="3-5" || seats==="11-25"){ plan="Multi-site"; why.push(sites!=="1" && sites ? "Multi-site covers 2 to 5 locations." : "You need 11 to 25 safety lead seats."); }
+    else if(seats==="4-10"){ plan="Professional"; why.push("You need more than 3 safety lead seats."); }
+    else { why.push("One site with up to 3 safety leads fits Essentials."); }
     if(plan==="Essentials" && (readiness<50 || (readiness<70 && (e>=40 || profile.owner!=="pro")))){
       plan="Professional";
       why.push("Your gaps call for more CSP time and next-day answers while you close them.");
