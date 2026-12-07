@@ -4,82 +4,90 @@ title: "Emergency Action Plans: What OSHA Actually Requires Small Businesses to
 date: 2026-07-07T00:16:54.869Z
 author: Aaron Leff, CSP
 topic: OSHA Compliance
-summary: Does your small business need a written OSHA emergency action plan?
-  Learn the 1910.38 requirements, penalties for non-compliance, and how to build
-  one.
+summary: With 10 or fewer employees, OSHA lets you communicate your emergency
+  action plan orally. With 11 or more, it must be in writing. What 1910.38
+  requires and how to get it done.
 ---
 
-*Update, November 2026: the EHS Simplified app is now [Agentic EHS](https://www.ehssimplified.com/blog/2026-11-22-introducing-agentic-ehs). The ideas below still hold; the tools got a lot better.*
+**Employers with 10 or fewer employees may communicate the emergency action plan orally; employers with 11 or more must have it in writing ([29 CFR 1910.38(b)](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38)).** A written plan also has to be kept in the workplace and available for employees to review.
 
-**Under OSHA's 29 CFR 1910.38, any employer whose workplace is covered by a standard requiring an emergency action plan (EAP) must have one — and if you have more than 10 employees, it must be written, not just talked about. Most small business owners assume a verbal "here's where the exit is" conversation counts. It doesn't, and the gap between what owners assume and what OSHA requires is where citations happen.**
+That line matters more than it looks. Plenty of small plants grow from 9 people to 14 without anyone noticing they crossed it, and a missing written plan is one of the easiest things for an OSHA inspector to spot. A serious violation can carry a penalty of up to [$16,550 in 2026](https://www.osha.gov/penalties).
 
-Emergency planning isn't just a fire-drill formality. According to the U.S. Chamber of Commerce Foundation and Verizon's 2026 national survey of small and mid-sized businesses, 69% have no disaster plan in place at all, even though the U.S. Small Business Administration reports that 25% of businesses that close after a disaster never reopen. For a small business owner, an emergency action plan isn't paperwork — it's the difference between a bad afternoon and a business that doesn't survive the year.
+## How Many Employees Before OSHA Requires a Written Emergency Action Plan?
 
-## What Is an OSHA Emergency Action Plan, and Does My Business Need One?
+Eleven. The rule in 29 CFR 1910.38(b) is simple: the plan must be in writing, kept in the workplace and available for employee review. The one exception is for employers with 10 or fewer employees, who may communicate the plan orally instead.
 
-An emergency action plan is a written document required whenever an OSHA standard in Part 1910 calls for one — this includes standards covering fire safety, hazardous materials, and several industry-specific rules [29 CFR 1910.38(a)]. If any OSHA standard that applies to your operations requires an EAP, this section's requirements kick in automatically.
+A few practical points:
 
-In plain terms: if you store flammable materials, work with hazardous chemicals, operate in a facility with a fire suppression or alarm system, or fall under several other general industry standards, you almost certainly need one. Many small business owners in manufacturing, construction, and hospitality don't realize how many "unrelated" OSHA standards quietly trigger this requirement.
+- **Oral still means a real plan.** At 10 or fewer, you still need every element OSHA lists below. You're just allowed to explain it out loud instead of writing it down.
+- **Watch your headcount.** If you're hiring, write the plan before you add employee number 11, not after.
+- **Writing it down is still the smart move at any size.** A written plan is the only way to show an inspector, a customer auditor or a new hire what the plan actually is.
 
-## Do I Need a Written Plan, or Can I Just Tell My Employees?
+## What Is an Emergency Action Plan, and Does My Plant Need One?
 
-This is the most common point of confusion, and it has a hard numeric line. OSHA requires the plan to be in writing, kept in the workplace, and available for employee review — with one exception: **employers with 10 or fewer employees may communicate the plan orally** [29 CFR 1910.38(b)].
+An emergency action plan (EAP) is your written playbook for what people do when something goes wrong: a fire, a chemical release, a severe-weather event. OSHA requires one whenever another OSHA standard in Part 1910 calls for it ([29 CFR 1910.38(a)](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38)).
 
-If you're a nine-person machine shop, an oral plan technically satisfies the letter of the rule — but "technically compliant" and "actually protects your people" aren't the same thing. If you have 11 employees and no written plan, that's a straightforward citation waiting to happen, and it's one of the easiest violations for an inspector to identify in the first five minutes of a walkthrough.
+In plain terms, most manufacturing plants end up needing one. Standards covering fire protection, flammable liquids and hazardous chemicals can all trigger it, and most shops have at least one of those.
 
-## What Are the Minimum Elements OSHA Requires in an EAP?
+## What Does OSHA Require in an Emergency Action Plan?
 
-At minimum, your plan must address [29 CFR 1910.38(c)]:
+At minimum, the plan must cover ([29 CFR 1910.38(c)](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38)):
 
-1. Procedures for reporting a fire or other emergency
-2. Evacuation procedures and emergency escape route assignments
-3. Procedures for employees who perform or shut down critical operations before evacuating
-4. Procedures to account for all employees after an evacuation
-5. Rescue and medical duties for employees who perform them
-6. Names or job titles of people who can be contacted for more information about the plan
+- How to report a fire or other emergency
+- Evacuation procedures and exit route assignments
+- Procedures for employees who stay behind to shut down critical operations before they evacuate
+- How to account for everyone after an evacuation
+- Rescue and medical duties for anyone assigned them
+- Names or job titles of people employees can contact about the plan
 
-Beyond the written plan itself, OSHA also requires you to maintain a working employee alarm system with a distinctive signal for each purpose [29 CFR 1910.38(d)], and to designate and train employees to assist with a safe, orderly evacuation [29 CFR 1910.38(e)]. A plan that lists an evacuation route but was never actually practiced with your team is a plan that exists on paper only — and inspectors know the difference.
+OSHA also requires an employee alarm system with a distinctive signal for each purpose ([1910.38(d)](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38)), and you must designate and train employees to help with a safe, orderly evacuation ([1910.38(e)](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38)).
 
-## What Happens If I Don't Have One and OSHA Shows Up?
+A plan that lists exit routes but was never walked through with your crew is a plan on paper only. Inspectors can usually tell within a couple of questions.
 
-This is where the cost conversation gets real. As of the 2026 penalty schedule, OSHA can issue [fines up to $16,550 per serious or other-than-serious violation, and up to $165,514 per willful or repeat violation](https://www.osha.gov/penalties). A missing or incomplete EAP is typically cited as a serious violation on its own — and if it's discovered during the investigation of an actual incident, it compounds the penalties tied to that incident significantly.
+## What Happens If OSHA Finds No Plan?
 
-Small employers can qualify for penalty reductions of up to 60% based on size, plus additional reductions for a clean compliance history and good-faith safety efforts — but those reductions only apply if you can show documentation. An oral plan with 11+ employees, or a written plan that was never reviewed with staff, doesn't give an inspector anything to credit you for.
+A missing or incomplete plan is typically cited as a serious violation. The maximum is $16,550 per serious violation and $165,514 per willful or repeat violation ([OSHA penalties](https://www.osha.gov/penalties)).
 
-## How Often Do I Need to Review or Update the Plan?
+Small employers do get a break. Since July 2025, OSHA can cut penalties by up to 70% for employers with 25 or fewer employees ([OSHA](https://www.osha.gov/news/newsreleases/osha-national-news-release/20250714)), and there are further reductions for a clean history and good-faith effort. But good faith is much easier to show with paperwork. A written plan with signed employee reviews gives an inspector something to credit you for.
 
-OSHA requires you to review the emergency action plan with each covered employee in three specific situations [29 CFR 1910.38(f)]: when the plan is first developed or the employee is newly assigned to a job, when that employee's responsibilities under the plan change, and whenever the plan itself is changed. In practice, this means a plan you wrote three years ago and never touched again is not compliant the moment your staff, layout, or operations change — which for most small businesses is more often than owners expect.
+It's not just about OSHA, either. In a 2026 national survey by the U.S. Chamber of Commerce Foundation and Verizon, only 31% of small and mid-sized businesses said they had a disaster plan ([U.S. Chamber Foundation](https://www.uschamberfoundation.org/disasters/94-of-small-businesses-say-they-could-recover-from-a-disaster-but-only-31-have-a-plan)).
 
-## Traditional Approach vs. EHS Simplified
+## How Often Do I Need to Review the Plan?
 
-| | Traditional Consultant-Built Plan | EHS Simplified |
-|---|---|---|
-| Initial setup | Weeks of back-and-forth, often a flat consulting fee | Guided template built for your industry, ready same day |
-| Updates when staff/layout changes | Requires scheduling a new consulting engagement | Update directly in the app as your business changes |
-| Employee review documentation | Manual sign-off sheets, easy to lose | Tracked digitally, timestamped, audit-ready |
-| Ongoing cost | Recurring consulting fees per revision | Flat, predictable subscription |
-| Access during an actual emergency | Wherever the paper copy happens to be | On your phone, any time |
+OSHA requires you to review the plan with each employee at three points ([1910.38(f)](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38)):
 
-EHS Simplified is a mobile compliance app built specifically for small manufacturers — and small business owners in hospitality and beyond — who need OSHA-required documentation — like emergency action plans — without hiring a full-time safety department or paying for a new consulting engagement every time something changes.
+- When the plan is first developed, or when the employee is first assigned to the job
+- When the employee's responsibilities under the plan change
+- Whenever the plan itself changes
 
-**Ready to see how it works?** [Try the Agentic EHS demo](https://demo.agentic-ehs.com) and see how a written plan gets drafted, or [schedule a call with a Certified Safety Professional](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting) if you want a human to walk through your specific risks first.
+A plan written three years ago usually isn't current. New hires, a rearranged floor or a new chemical on the shelf all mean it's time for another look.
+
+## How EHS Simplified Helps
+
+The difference with EHS Simplified is who's behind it. I've spent more than 25 years in safety inside manufacturing plants, and I hold the Certified Safety Professional (CSP) credential.
+
+- **Our Agentic EHS software drafts your emergency action plan** for your site, using your exits, your alarms and your people.
+- **It tracks the employee reviews** OSHA requires, with sign-offs you can pull up in seconds.
+- **A CSP checks the work** and answers your questions, so you know the plan will hold up.
 
 ## Frequently Asked Questions
 
-**Does every small business need a written emergency action plan?**
-Only if an OSHA standard that applies to your operations requires one, and only if you have more than 10 employees. Businesses with 10 or fewer employees may communicate the plan orally, though a written plan is still best practice.
+### How many employees before OSHA requires a written emergency action plan?
 
-**What's the minimum number of employees before OSHA requires a written plan instead of an oral one?**
-11 employees. At 10 or fewer, oral communication of the plan satisfies 29 CFR 1910.38(b).
+Eleven. Employers with 10 or fewer employees may communicate the plan orally. With 11 or more, the plan must be in writing, kept in the workplace and available for employees to review (29 CFR 1910.38(b)).
 
-**Can I get fined just for not having an emergency action plan, even if nothing has happened yet?**
-Yes. OSHA doesn't require an actual emergency to occur before citing a missing or deficient EAP. It can be identified during any general inspection.
+### Does a small business with 10 or fewer employees still need an emergency action plan?
 
-**How much can a missing emergency action plan cost my business?**
-As of the 2026 penalty schedule, a serious violation can carry a fine of up to $16,550. If the violation is classified as willful or repeat, that maximum rises to $165,514.
+Yes, if an OSHA standard that applies to your work requires one. The plan still has to cover every required element. You're only allowed to communicate it orally instead of in writing.
 
-**Do I need to run fire drills, or is the written plan enough?**
-The written plan alone is not sufficient. OSHA requires you to designate and train employees to assist in a safe, orderly evacuation, which in practice means your team needs to actually know and practice the plan, not just have it on file.
+### Can OSHA fine me for not having a plan if nothing has happened?
 
-**How often should I update my emergency action plan?**
-Review it whenever the plan is changed, whenever an employee's responsibilities under it change, and whenever a new employee is assigned to a role covered by the plan. For most growing businesses, that means more frequently than the "set it and forget it" approach many owners currently use.
+Yes. OSHA doesn't need an actual emergency to cite a missing or incomplete plan. It can come up in any inspection.
+
+### What has to be in a written emergency action plan?
+
+At minimum: how to report an emergency, evacuation procedures and exit routes, procedures for anyone shutting down critical operations, how to account for employees after evacuating, rescue and medical duties, and who to contact about the plan (29 CFR 1910.38(c)).
+
+## Your next step
+
+See what a done-for-you safety program costs, emergency action plan included: [compare EHS Simplified plans](/plans).
