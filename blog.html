@@ -115,16 +115,26 @@
         const frontmatter = {};
         const match = text.match(/^---\n([\s\S]*?)\n---/);
         if (match) {
+          // Lines that start with spaces continue the previous value (multi-line titles and summaries)
+          let currentKey = null;
           match[1].split('\n').forEach(line => {
-            const [key, ...val] = line.split(': ');
-            if (key && val.length) frontmatter[key.trim()] = val.join(': ').trim().replace(/^"|"$/g, '');
+            if (/^[a-zA-Z]/.test(line) && line.includes(':')) {
+              const idx = line.indexOf(':');
+              currentKey = line.substring(0, idx).trim();
+              frontmatter[currentKey] = line.substring(idx + 1).trim();
+            } else if (line.startsWith('  ') && currentKey) {
+              frontmatter[currentKey] += ' ' + line.trim();
+            }
           });
+          Object.keys(frontmatter).forEach(k => { frontmatter[k] = frontmatter[k].trim().replace(/^"|"$/g, ''); });
         }
         const bodyMatch = text.match(/^---[\s\S]*?---\n([\s\S]*)$/);
         const body = bodyMatch ? bodyMatch[1].replace(/<!--[\s\S]*?-->/g, '').trim() : '';
         const summary = frontmatter.summary || body.replace(/#+\s/g, '').replace(/\*\*/g, '').substring(0, 160) + '...';
         allPosts.push({ ...frontmatter, summary, fullBody: body, slug: file.name.replace('.md', '') });
       }
+      // Newest posts first
+      allPosts.sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
       loading.style.display = 'none';
 
       // Check if URL points to a specific post on load
