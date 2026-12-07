@@ -77,7 +77,7 @@ The bigger cost is what gets missed. OSHA's maximum penalty for a serious violat
 
 ## Where EHS Simplified fits
 
-I built EHS Simplified for the plant that needs real safety expertise but not a full-time hire. It's a done-for-you option: our Agentic EHS software handles the day-to-day safety work, and a Certified Safety Professional checks it and answers your questions.
+I built EHS Simplified for the plant that needs real safety expertise but not a full-time hire. The difference is who's behind it: an experienced safety professional, not just software. I've spent more than 25 years in safety inside manufacturing plants, and I hold the Certified Safety Professional (CSP) credential. Our Agentic EHS software handles the day-to-day safety work, and a CSP checks it and answers your questions.
 
 Here's what that looks like in practice:
 
@@ -87,7 +87,7 @@ Here's what that looks like in practice:
 
 To be fair about it: this is a remote service. If your plant needs someone physically on the floor every day, a full-time hire or an on-site fractional manager is the better fit. On-site visits are available from us, but they're quoted separately.
 
-After 25 years working inside manufacturing plants, here's what I've seen: most small shops don't have a safety problem so much as a "who's going to do this" problem. Pick the option that answers that question for your plant.
+What I've seen over those years: most small shops don't have a safety problem so much as a "who's going to do this" problem. Pick the option that answers that question for your plant.
 
 ## Frequently asked questions
 
