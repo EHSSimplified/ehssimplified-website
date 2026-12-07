@@ -1,6 +1,6 @@
 ---
 title: "Safety Software vs. a Done-For-You Safety Program"
-date: 2026-12-15T23:00:00.000Z
+date: 2026-12-07T23:00:00.000Z
 author: Aaron Leff, CSP
 topic: Manufacturing Safety
 summary: The subscription is the small cost. The hours to run it are the big

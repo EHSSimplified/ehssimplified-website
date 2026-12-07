@@ -1,6 +1,6 @@
 ---
 title: "What Does EHS Management Cost for a Small Manufacturer?"
-date: 2026-12-08T23:00:00.000Z
+date: 2026-12-07T22:00:00.000Z
 author: Aaron Leff, CSP
 topic: Manufacturing Safety
 summary: A full-time EHS manager runs about $110K-$170K a year with benefits.
