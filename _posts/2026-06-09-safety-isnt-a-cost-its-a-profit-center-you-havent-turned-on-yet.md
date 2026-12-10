@@ -64,6 +64,6 @@ If you've ever lost a bid to a prequalification score, or you suspect your mod i
 
 - - -
 
-*Aaron Leff is a Certified Safety Professional (CSP) with 25+ years of hands-on field experience and the founder of EHS Simplified, a managed safety program for small businesses. Learn more at ehssimplified.com.*
+*Aaron Leff is a Certified Safety Professional (CSP) with nearly 25 years of hands-on field experience and the founder of EHS Simplified, a managed safety program for small businesses. Learn more at ehssimplified.com.*
 
 <!--EndFragment-->

@@ -96,4 +96,4 @@ Yes. OSHA's fall protection and ladder standards apply regardless of company siz
 
 ---
 
-*Written by **Aaron Leff, CSP** — Certified Safety Professional and founder of EHS Simplified, with 25+ years of EHS experience helping small manufacturers stay safe and compliant.*
+*Written by **Aaron Leff, CSP** — Certified Safety Professional and founder of EHS Simplified, with nearly 25 years of EHS experience helping small manufacturers stay safe and compliant.*
