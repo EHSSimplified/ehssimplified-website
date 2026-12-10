@@ -64,7 +64,7 @@ A plan written three years ago usually isn't current. New hires, a rearranged fl
 
 ## How EHS Simplified Helps
 
-The difference with EHS Simplified is who's behind it. I've spent nearly 25 years in safety inside manufacturing plants, and I hold the Certified Safety Professional (CSP) credential.
+The difference with EHS Simplified is who's behind it. I've spent over 20 years in safety inside manufacturing plants, and I hold the Certified Safety Professional (CSP) credential.
 
 - **Our Agentic EHS software drafts your emergency action plan** for your site, using your exits, your alarms and your people.
 - **It tracks the employee reviews** OSHA requires, with sign-offs you can pull up in seconds.

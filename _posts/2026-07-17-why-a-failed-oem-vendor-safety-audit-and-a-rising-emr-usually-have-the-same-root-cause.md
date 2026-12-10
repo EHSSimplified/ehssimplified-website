@@ -68,7 +68,7 @@ Most small and mid-size manufacturers treat vendor audits as a one-time scramble
 
 That's the exact gap between plant owners who *think* they're covered and owners who actually are. And it's the same gap that shows up on your OSHA 300 log when your workers' comp renewal notice arrives higher than expected — not because you failed an audit, but because the underlying conditions never got fixed.
 
-I spent nearly 25 years running safety inside manufacturing operations before becoming a CSP — this is the exact gap I watched plants fall into from the inside. EHS Simplified is a mobile OSHA compliance app built for small and mid-size manufacturers: it keeps LOTO procedures, machine guarding documentation, and training records current and audit-ready year-round, instead of buried in a binder nobody opens until the next scorecard is due.
+I spent over 20 years running safety inside manufacturing operations before becoming a CSP — this is the exact gap I watched plants fall into from the inside. EHS Simplified is a mobile OSHA compliance app built for small and mid-size manufacturers: it keeps LOTO procedures, machine guarding documentation, and training records current and audit-ready year-round, instead of buried in a binder nobody opens until the next scorecard is due.
 
 ## FAQ
 

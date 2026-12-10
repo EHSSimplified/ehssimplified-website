@@ -87,7 +87,7 @@ Here's what that looks like in practice:
 
 To be fair about it: this is a remote service. If your plant needs someone physically on the floor every day, a full-time hire or an on-site fractional manager is the better fit. On-site visits are available from us, but they're quoted separately.
 
-After nearly 25 years working inside manufacturing plants, here's what I've seen: most small shops don't have a safety problem so much as a "who's going to do this" problem. Pick the option that answers that question for your plant.
+After more than 20 years working inside manufacturing plants, here's what I've seen: most small shops don't have a safety problem so much as a "who's going to do this" problem. Pick the option that answers that question for your plant.
 
 ## Frequently asked questions
 

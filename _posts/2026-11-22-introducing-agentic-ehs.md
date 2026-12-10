@@ -38,7 +38,7 @@ Workers are always free, and anyone can ask a safety question.
 
 ## Is AI safe to use for a safety program?
 
-Only with a person in charge of it. That's the rule I built this around. The AI writes the first draft. Nothing is final until a named person at your company approves it, and a CSP is there to check the work and answer the hard questions. In nearly 25 years of EHS work, I've learned the expert part is judgment, not typing. Agentic EHS takes the typing.
+Only with a person in charge of it. That's the rule I built this around. The AI writes the first draft. Nothing is final until a named person at your company approves it, and a CSP is there to check the work and answer the hard questions. In more than 20 years of EHS work, I've learned the expert part is judgment, not typing. Agentic EHS takes the typing.
 
 ## What does it cost?
 
