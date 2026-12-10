@@ -3,7 +3,7 @@ title: Why I Built EHS Simplified (And Why It Matters for Your Business)
 date: 2026-05-11T08:00:24.934Z
 author: Aaron Leff, CSP
 topic: General EHS
-summary: "After 25 years in Environmental Health & Safety, I kept seeing the
+summary: "After more than 20 years in Environmental Health & Safety, I kept seeing the
   same problem: small businesses that wanted to do right by their people but had
   no practical tools to make it happen. That's why I built EHS Simplified — a
   mobile safety app designed specifically for small manufacturers under 100
@@ -22,7 +22,7 @@ summary: "After 25 years in Environmental Health & Safety, I kept seeing the
 
 - - -
 
-Let me be upfront about something: I've spent over 25 years in Environmental Health & Safety, and the problem I kept running into wasn't complicated equipment or exotic chemical hazards. It was something much simpler — small businesses that genuinely wanted to do right by their people, but had no practical way to do it.
+Let me be upfront about something: I've spent over 20 years in Environmental Health & Safety, and the problem I kept running into wasn't complicated equipment or exotic chemical hazards. It was something much simpler — small businesses that genuinely wanted to do right by their people, but had no practical way to do it.
 
 The safety tools that existed were built for corporations. Big budgets, dedicated safety departments, full-time compliance staff. Not for the 12-person machine shop, the 40-employee packaging plant, or the specialty foods producer trying to keep their line running safely between back-to-back shifts.
 
@@ -41,7 +41,7 @@ It puts everything your team needs in their pocket:
 * A secure company document portal
 * Emergency contacts and response plans
 
-And here's the part that matters most: it's built by a CSP. That's not a marketing line. It means the inspection checklists, the training content, the hazard controls — all of it reflects 25 years of real-world EHS work, not a template somebody found online.
+And here's the part that matters most: it's built by a CSP. That's not a marketing line. It means the inspection checklists, the training content, the hazard controls — all of it reflects over 20 years of real-world EHS work, not a template somebody found online.
 
 ## Why Safety Can't Wait
 
@@ -61,7 +61,7 @@ If you've got a question you'd like me to tackle, reach out. I'm a real person, 
 
 - - -
 
-*Aaron Leff is a Certified Safety Professional (CSP) with 25+ years of EHS experience and the founder of EHS Simplified. He works with small manufacturers — and small businesses across food service and more — to build safety programs that actually get used.*
+*Aaron Leff is a Certified Safety Professional (CSP) with over 20 years of EHS experience and the founder of EHS Simplified. He works with small manufacturers — and small businesses across food service and more — to build safety programs that actually get used.*
 
 *Ready to see it? [Try the Agentic EHS demo](https://demo.agentic-ehs.com) — no sign-up required.*
 

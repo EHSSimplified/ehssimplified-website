@@ -72,7 +72,7 @@ At minimum, once a year. Beyond that, time it around:
 * **Before an OEM vendor audit** — a plant safety scorecard failure is expensive in a different way (lost or paused vendor contracts), and it's driven by the same floor-level gaps an outside review surfaces early.
 * **After any near-miss or new equipment install** — new processes are where normalized deviance starts fresh.
 
-I spent 25+ years running safety programs inside manufacturing plants before I became a CSP and started doing this from the outside. I've been the in-house manager who stopped seeing the propped-open guard. That's exactly why the outside look works — it's not about catching your team doing something wrong. It's about catching what everyone stopped noticing.
+I spent over 20 years running safety programs inside manufacturing plants before I became a CSP and started doing this from the outside. I've been the in-house manager who stopped seeing the propped-open guard. That's exactly why the outside look works — it's not about catching your team doing something wrong. It's about catching what everyone stopped noticing.
 
 ## Get a No-Cost Read on Where Your Blind Spots Might Be
 
@@ -82,7 +82,7 @@ Start with our free **Safety Culture Self-Assessment** — a short, no-obligatio
 
 Want to see how Agentic EHS keeps inspections, SDS access and training in one place between outside audits? **[Try the free demo →](https://demo.agentic-ehs.com)**
 
-Want a CSP with 25 years of in-house manufacturing experience to walk your floor directly? **[Schedule a consult with Aaron →](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting)**
+Want a CSP with over 20 years of in-house manufacturing experience to walk your floor directly? **[Schedule a consult with Aaron →](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting)**
 
 - - -
 

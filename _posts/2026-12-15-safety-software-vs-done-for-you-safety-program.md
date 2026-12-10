@@ -69,7 +69,7 @@ A Certified Safety Professional (CSP) has passed a board exam and has years of p
 
 ## How EHS Simplified works
 
-This is why I built EHS Simplified the way I did. I've spent more than 25 years working in safety inside manufacturing plants, and I hold the CSP. Every plan has an experienced safety pro behind it.
+This is why I built EHS Simplified the way I did. I've spent over 20 years working in safety inside manufacturing plants, and I hold the CSP. Every plan has an experienced safety pro behind it.
 
 - **Our Agentic EHS software does the day-to-day work.** It drafts written programs for your site, runs training with sign-offs, schedules inspections and keeps your logs and calendar current.
 - **A CSP checks it.** Every plan includes CSP time every month, and you can send a question to a CSP from any screen.
