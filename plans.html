@@ -244,6 +244,17 @@
       line-height: 1.6;
     }
 
+    /* ── Monthly / yearly: both prices are in the HTML; the toggle swaps which is large ── */
+    .billing-month .price-y, .billing-year .price-m { display: none; }
+    .pricing-price > .price-m, .pricing-price > .price-y { font-size: inherit; font-weight: inherit; color: inherit; }
+    .pricing-alt { font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+    .plan-terms { font-size: 0.78rem; color: var(--mid); line-height: 1.5; margin: 10px 0 0; }
+    .plan-terms strong { color: var(--dark); }
+    .switch-nudge { text-align: center; font-size: 0.9rem; color: var(--mid); margin: 12px auto 0; }
+    .billing-terms-title { font-family: var(--font-display); font-size: 1.2rem; font-weight: 800; color: var(--dark); margin-bottom: 10px; }
+    .billing-terms { margin: 0 0 18px 18px; font-size: 0.9rem; color: var(--mid); line-height: 1.6; }
+    .billing-terms li { margin-bottom: 6px; }
+
     /* ── Pricing grid: 4 plans ── */
     .pricing-grid {
       grid-template-columns: repeat(4, 1fr);
@@ -316,31 +327,38 @@
     <button type="button" class="on" data-billing="month" aria-pressed="true">Monthly</button>
     <button type="button" data-billing="year" aria-pressed="false">Yearly <small>2 months free</small></button>
   </div>
-  <div class="pricing-grid" style="max-width:1200px;margin:24px auto 0;">
+  <p class="switch-nudge">Already on a monthly plan? Switch to yearly anytime and get 2 months free.</p>
+  <div class="pricing-grid billing-month" id="plan-grid" style="max-width:1200px;margin:24px auto 0;">
     <div class="pricing-card">
       <div class="pricing-tier">One site</div>
       <div class="pricing-name">Essentials</div>
-      <div class="pricing-price" data-month="$449" data-year="$4,490">$449<span class="per">/mo</span></div>
-      <div class="pricing-period" data-month="Billed monthly · cancel any time" data-year="Billed yearly · 2 months free">Billed monthly · cancel any time</div>
+      <div class="pricing-price"><span class="price-m">$449<span class="per">/mo</span></span><span class="price-y">$4,490<span class="per">/yr</span></span></div>
+      <div class="pricing-alt"><span class="price-m">or $4,490/yr paid yearly, 2 months free</span><span class="price-y">or $449/mo billed monthly</span></div>
+      <div class="pricing-period"><span class="price-m">Billed monthly · cancel anytime</span><span class="price-y">Paid upfront for 12 months · 2 months free</span></div>
       <ul class="pricing-features"><li>1 CSP hour every month</li><li>CSP answers within 2 business days</li><li>3 safety lead seats · unlimited workers</li><li>1 site</li><li>Every feature included</li></ul>
       <a href="https://app.agentic-ehs.com/start" class="pricing-btn pricing-btn-outline">Start 14-day free trial</a>
+      <p class="plan-terms"><span class="price-m"><strong>Billed monthly, cancel anytime.</strong> No long-term commitment.</span><span class="price-y"><strong>Paid upfront for 12 months.</strong> Non-refundable after the first 14 days. Renews automatically; turn off auto-renewal anytime in your account with one click.</span></p>
     </div>
     <div class="pricing-card popular">
       <div class="popular-badge">Most popular</div>
       <div class="pricing-tier">Growing teams</div>
       <div class="pricing-name">Professional</div>
-      <div class="pricing-price" data-month="$849" data-year="$8,490">$849<span class="per">/mo</span></div>
-      <div class="pricing-period" data-month="Billed monthly · cancel any time" data-year="Billed yearly · 2 months free">Billed monthly · cancel any time</div>
+      <div class="pricing-price"><span class="price-m">$849<span class="per">/mo</span></span><span class="price-y">$8,490<span class="per">/yr</span></span></div>
+      <div class="pricing-alt"><span class="price-m">or $8,490/yr paid yearly, 2 months free</span><span class="price-y">or $849/mo billed monthly</span></div>
+      <div class="pricing-period"><span class="price-m">Billed monthly · cancel anytime</span><span class="price-y">Paid upfront for 12 months · 2 months free</span></div>
       <ul class="pricing-features"><li>2 CSP hours every month</li><li>CSP answers by the next business day</li><li>10 safety lead seats · unlimited workers</li><li>1 site</li><li>Every feature included</li></ul>
       <a href="https://app.agentic-ehs.com/start" class="pricing-btn pricing-btn-filled">Start 14-day free trial</a>
+      <p class="plan-terms"><span class="price-m"><strong>Billed monthly, cancel anytime.</strong> No long-term commitment.</span><span class="price-y"><strong>Paid upfront for 12 months.</strong> Non-refundable after the first 14 days. Renews automatically; turn off auto-renewal anytime in your account with one click.</span></p>
     </div>
     <div class="pricing-card">
       <div class="pricing-tier">Several locations</div>
       <div class="pricing-name">Multi-site</div>
-      <div class="pricing-price" data-month="$1,695" data-year="$16,950">$1,695<span class="per">/mo</span></div>
-      <div class="pricing-period" data-month="Billed monthly · cancel any time" data-year="Billed yearly · 2 months free">Billed monthly · cancel any time</div>
+      <div class="pricing-price"><span class="price-m">$1,695<span class="per">/mo</span></span><span class="price-y">$16,950<span class="per">/yr</span></span></div>
+      <div class="pricing-alt"><span class="price-m">or $16,950/yr paid yearly, 2 months free</span><span class="price-y">or $1,695/mo billed monthly</span></div>
+      <div class="pricing-period"><span class="price-m">Billed monthly · 12-month agreement</span><span class="price-y">Paid upfront · 12-month agreement</span></div>
       <ul class="pricing-features"><li>4 CSP hours every month</li><li>CSP answers the same business day</li><li>25 safety lead seats · unlimited workers</li><li>5 sites</li><li>Every feature included</li></ul>
       <a href="https://app.agentic-ehs.com/start" class="pricing-btn pricing-btn-outline">Start 14-day free trial</a>
+      <p class="plan-terms"><span class="price-m"><strong>12-month agreement</strong>, billed monthly.</span><span class="price-y"><strong>12-month agreement</strong>, paid upfront. Non-refundable after the first 14 days. Renews automatically; turn off auto-renewal anytime in your account with one click.</span></p>
     </div>
     <div class="pricing-card">
       <div class="pricing-tier">Larger companies</div>
@@ -349,6 +367,7 @@
       <div class="pricing-period">Priced to your sites and team</div>
       <ul class="pricing-features"><li>More sites and safety lead seats</li><li>A dedicated CSP and agreed response times</li><li>Setup, data moves and team training</li><li>Every feature included</li></ul>
       <a href="https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting" target="_blank" rel="noopener" class="pricing-btn pricing-btn-outline">Talk to us</a>
+      <p class="plan-terms"><strong>12-month agreement.</strong></p>
     </div>
   </div>
   <div class="plan-included" style="max-width:1200px;margin:40px auto 0;">
@@ -364,7 +383,16 @@
       <li>Workers free and unlimited; anyone can ask a safety question</li>
     </ul>
   </div>
-  <div class="pricing-note" style="max-width:1200px;margin:32px auto 0;">
+  <div class="pricing-note" id="billing-terms" style="max-width:1200px;margin:32px auto 0;">
+    <h2 class="billing-terms-title">Billing terms</h2>
+    <ul class="billing-terms">
+      <li><strong>Essentials and Professional, monthly:</strong> billed monthly, cancel anytime. No long-term commitment.</li>
+      <li><strong>Essentials and Professional, yearly:</strong> paid upfront for 12 months, with 2 months free. Yearly plans are non-refundable after the first 14 days.</li>
+      <li><strong>Multi-site and Enterprise:</strong> 12-month agreements.</li>
+      <li><strong>Auto-renewal:</strong> yearly plans renew automatically. You can turn off auto-renewal anytime in your account with one click. You keep full access until the end of the paid year, and the plan then just doesn’t renew.</li>
+      <li><strong>Renewal reminder:</strong> we email you 30 days before a yearly plan renews.</li>
+      <li><strong>Already on a monthly plan?</strong> Switch to yearly anytime and get 2 months free.</li>
+    </ul>
     <p><strong>14-day free trial:</strong> $0 today. Your card is charged on day 15 unless you cancel first. During the trial you can draft up to 3 written programs, and printouts are marked “Trial.” Both limits go away when your plan starts.</p>
     <p><strong>Safety lead seats</strong> are for anyone who runs safety, from managers and supervisors to foremen and senior techs in the field. Leads can run toolbox talks, sign visitors in and out, and manage programs. Workers are always free and unlimited.</p>
     <p>Extra safety lead seats $25/month, extra sites $150/month, extra CSP hours $195. Bigger projects, like an on-site visit or a full program overhaul, are quoted separately and never billed without your approval. Prices exclude applicable taxes. Paying by PO and invoice? <a href="https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting" target="_blank" rel="noopener">Talk to us</a>.</p>
@@ -406,8 +434,10 @@
     b.addEventListener('click', function () {
       var k = b.getAttribute('data-billing');
       btns.forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-      document.querySelectorAll('.pricing-price[data-month]').forEach(function (p) { p.firstChild.nodeValue = p.getAttribute('data-' + k); p.querySelector('.per').textContent = k === 'year' ? '/yr' : '/mo'; });
-      document.querySelectorAll('.pricing-period[data-month]').forEach(function (p) { p.textContent = p.getAttribute('data-' + k); });
+      // Both prices are written in the page; the toggle only changes which one is shown large.
+      var grid = document.getElementById('plan-grid');
+      grid.classList.toggle('billing-year', k === 'year');
+      grid.classList.toggle('billing-month', k !== 'year');
     });
   });
 })();
@@ -453,6 +483,7 @@
         <a href="https://demo.agentic-ehs.com" target="_blank" rel="noopener">See the demo</a>
       </div>
     </div>
+    <p class="footer-billing">Billing: Essentials and Professional monthly plans are billed monthly, cancel anytime, with no long-term commitment. Yearly plans are paid upfront for 12 months, with 2 months free, and are non-refundable after the first 14 days. Yearly plans renew automatically; turn off auto-renewal anytime in your account with one click, and we email you 30 days before renewal. Multi-site and Enterprise are 12-month agreements. <a href="/plans#billing-terms">Billing terms</a></p>
     <div class="footer-bottom">
       <span>© 2026 EHS Simplified. All rights reserved.</span>
       <span class="footer-csp">Aaron Leff, CSP · Founder &amp; Consultant</span>
