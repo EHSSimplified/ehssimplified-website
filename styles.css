@@ -212,6 +212,12 @@ body {
   font-weight: 500;
 }
 
+/* Homepage "Plans from $449/month" links to /plans */
+.hero-stat-link { text-decoration: none; display: block; }
+.hero-stat-link .hero-stat-num { white-space: nowrap; }
+.hero-stat-num small { font-size: 0.45em; font-weight: 700; }
+.hero-stat-link:hover .hero-stat-label, .hero-stat-link:focus-visible .hero-stat-label { color: var(--white); text-decoration: underline; }
+
 .hero-card {
   background: rgba(255,255,255,0.05);
   border: 1px solid rgba(255,255,255,0.1);
@@ -1007,6 +1013,10 @@ footer {
 
 .footer-col a:hover { color: var(--white); }
 
+.footer-billing { font-size: 0.78rem; line-height: 1.6; color: #94A3B8; margin: 24px 0 0; max-width: 900px; }
+.footer-billing a { color: #94A3B8; text-decoration: underline; }
+.footer-billing a:hover { color: var(--white); }
+
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.08);
   padding-top: 24px;
@@ -1088,6 +1098,9 @@ footer {
   color: var(--blue);
   font-weight: 600;
 }
+
+.faq-item ul { margin: 0 0 12px 18px; font-size: 0.95rem; color: var(--muted); line-height: 1.65; }
+.faq-item li { margin-bottom: 4px; }
 
 /* ─── AGENTIC EHS LAUNCH ─── */
 .hero-trial { margin-top: 14px; font-size: 0.95rem; color: #CBD5E1; }
