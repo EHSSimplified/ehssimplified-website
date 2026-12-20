@@ -3,7 +3,7 @@
 
 Last updated: 2026-12-20
 
-EHS Simplified, LLC is led by Aaron Leff, CSP (over 20 years in EHS). Its software, Agentic EHS, serves companies from a single small shop to several sites: the operations, HR or plant manager or owner who carries safety duties without a safety background, the in-house safety professional running a department of one, and multi-site companies. Nothing the AI drafts is final until someone on the customer's team approves it. EHS Simplified provides software, recommendations and professional advice; the customer remains responsible for its own safety program and makes the final decisions.
+EHS Simplified, LLC is led by Aaron Leff, CSP (over 20 years in EHS). Its software, Agentic EHS, serves companies from a single small shop to several sites: the operations, HR or plant manager or owner who carries safety duties without a safety background, the in-house safety professional running a department of one, and multi-site companies. Nothing the AI drafts is final until someone on the customer's team approves it. EHS Simplified provides software, recommendations and professional advice; the customer remains responsible for its own safety program and makes the final decisions. "Approve" means the customer adopts a program as its own and puts it into use; a CSP's review is a recommendation (professional advice), not an approval or a certification of compliance.
 
 ## Pages
 - Homepage: https://www.ehssimplified.com/
