@@ -17,7 +17,7 @@ Most options fall into one of two groups.
 
 **Self-serve safety software** gives you the tools: written program templates, training materials, inspection forms, an SDS library, reminders and records in one place. Your team does the work with those tools.
 
-**A done-for-you safety program** does the work with you. The programs get drafted for your site, the training and inspections get scheduled, the records stay current, and an experienced safety professional reviews it and answers your questions.
+**A done-for-you safety program** does the work with you. The programs get drafted for your site, the training and inspections get scheduled, the records stay current, and an experienced safety professional reviews it and answers your questions. "Done for you" means the legwork, not the decisions: your program and the calls in it stay yours.
 
 Both are legitimate. They're built for different plants.
 
@@ -28,6 +28,7 @@ Both are legitimate. They're built for different plants.
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Who does the work</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Your people</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">The service, with your people</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Who checks it</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Whoever on your team knows safety best</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">A credentialed safety professional</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Works best when</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">You already have a safety person with time</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Safety landed on someone with a full-time job already</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Who makes the decisions</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">You</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">You. The service advises; your team approves</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Main risk</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Nobody has time to use it</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Less hands-on control, if you want to do it all yourself</td></tr>
 </tbody>
 </table>
@@ -65,17 +66,18 @@ Templates and checklists are easy to find. Judgment isn't.
 
 Knowing whether your lockout procedure would hold up, which written programs your shop actually needs, or whether a near-miss is a one-off or a pattern takes experience. That's the difference between a binder that sits on a shelf and a program that works on the floor.
 
-A Certified Safety Professional (CSP) has passed a board exam and has years of professional safety experience behind the credential ([BCSP](https://www.bcsp.org/CSP)). That matters when someone has to sign off on your program.
+A Certified Safety Professional (CSP) has passed a board exam and has years of professional safety experience behind the credential ([BCSP](https://www.bcsp.org/CSP)). That matters when you want an expert to look over your program before you sign off on it.
 
 ## How EHS Simplified works
 
 This is why I built EHS Simplified the way I did. I've spent over 20 years working in safety inside manufacturing plants, and I hold the CSP. Every plan has an experienced safety pro behind it.
 
 - **Our Agentic EHS software does the day-to-day work.** It drafts written programs for your site, runs training with sign-offs, schedules inspections and keeps your logs and calendar current.
-- **A CSP checks it.** Every plan includes CSP time every month, and you can send a question to a CSP from any screen.
+- **A CSP checks it and advises.** Every plan includes CSP time every month, and you can send a question to a CSP from any screen.
+- **You make the call.** Nothing goes live until someone on your team approves it. It's your program, with expert help behind it.
 - **One monthly price.** Plans run from $449 to $1,695 a month. Workers are always free.
 
-It's a remote service. If your plant needs a safety person on the floor every day, hire one. If you need the work done right without adding a salary, that's what we're here for.
+It's a remote service. If your plant needs a safety person on the floor every day, hire one. If you need expert help with the work without adding a salary, that's what we're here for.
 
 For the full cost picture, including a full-time hire, an hourly consultant and a fractional EHS manager, see [What Does EHS Management Cost for a Small Manufacturer?](/blog/2026-12-08-what-does-ehs-management-cost-for-a-small-manufacturer)
 
@@ -106,8 +108,8 @@ It varies widely. Many tools charge per user per month, so the total depends on 
 
 ### Do I need a CSP to run my safety program?
 
-OSHA doesn't require one. But having a qualified safety professional review your programs is the surest way to know they'll hold up.
+OSHA doesn't require one. But having a qualified safety professional review your programs is one of the best ways to catch gaps before an inspector or an injury does.
 
 ## Your next step
 
-See what a done-for-you safety program costs for your plant: [compare EHS Simplified plans](/plans).
+See what CSP-backed safety support costs for your plant: [compare EHS Simplified plans](/plans).

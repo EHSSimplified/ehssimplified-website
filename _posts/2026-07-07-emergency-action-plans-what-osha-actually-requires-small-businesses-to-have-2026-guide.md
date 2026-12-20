@@ -90,4 +90,4 @@ At minimum: how to report an emergency, evacuation procedures and exit routes, p
 
 ## Your next step
 
-See what a done-for-you safety program costs, emergency action plan included: [compare EHS Simplified plans](/plans).
+See what CSP-backed safety support costs, emergency action plan included: [compare EHS Simplified plans](/plans).
