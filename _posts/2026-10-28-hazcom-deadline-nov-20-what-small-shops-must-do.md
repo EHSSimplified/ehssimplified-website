@@ -67,7 +67,7 @@ Train everyone who works with or near a chemical that has a newly identified haz
 
 Hazard communication was the most frequently cited general industry standard in OSHA's preliminary FY2026 data ([OSHA](https://www.osha.gov/top10citedstandards)). It ranked #2 overall, behind construction fall protection, with 1,961 citations ([Carrier Management](https://www.carriermanagement.com/news/2026/09/15/291957.htm)). In FY2025, employers with fewer than 20 employees received the most HazCom citations, and fabricated metal product manufacturing was the second most cited small-employer sector ([J.J. Keller](https://www.jjkellersafety.com/resources/articles/2026/small-employers-lead-osha-hazcom-violations-fy-2025)). A serious violation can carry a penalty of up to $16,550 ([OSHA](https://www.osha.gov/memos/2026-05-21/2026-annual-adjustments-osha-civil-penalties)). Missing labels and outdated training records can be cited as separate items.
 
-The bigger reason is simpler. When your people don't know what's in the container, they can't protect themselves, and a good program prevents injuries, lost time and turnover. In my years running safety inside [manufacturing plants](https://www.ehssimplified.com/about.html), the shops with clean labels and current SDSs were nearly always the ones where the rest of the program worked too.
+The bigger reason is simpler. When your people don't know what's in the container, they can't protect themselves, and a good program helps prevent injuries, lost time and turnover. In my years running safety inside [manufacturing plants](https://www.ehssimplified.com/about.html), the shops with clean labels and current SDSs were nearly always the ones where the rest of the program worked too.
 
 ## Frequently asked questions
 

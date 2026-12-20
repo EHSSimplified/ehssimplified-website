@@ -77,7 +77,7 @@ The bigger cost is what gets missed. OSHA's maximum penalty for a serious violat
 
 ## Where EHS Simplified fits
 
-I built EHS Simplified for the plant that needs real safety expertise but not a full-time hire. It's a done-for-you option: our Agentic EHS software handles the day-to-day safety work, and a Certified Safety Professional checks it and answers your questions.
+I built EHS Simplified for the plant that needs real safety expertise but not a full-time hire. It's a done-for-you option: our Agentic EHS software handles the day-to-day safety legwork, a Certified Safety Professional checks it and answers your questions, and your team makes the final calls.
 
 Here's what that looks like in practice:
 
@@ -109,4 +109,4 @@ Many tools charge per user per month, so the total depends on how many people ne
 
 ## Your next step
 
-See what a done-for-you safety program costs for your plant: [compare EHS Simplified plans](/plans).
+See what CSP-backed safety support costs for your plant: [compare EHS Simplified plans](/plans).
