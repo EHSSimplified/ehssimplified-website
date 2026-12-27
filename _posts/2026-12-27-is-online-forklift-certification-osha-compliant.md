@@ -63,10 +63,6 @@ At least every three years. Refresher training is also required when an operator
 
 No. OSHA doesn't require licenses or wallet cards. You can issue them, but the certification record is what counts ([OSHA FAQ](https://www.osha.gov/training/library/powered-industrial-trucks/faq)).
 
-### Is annual forklift training required?
-
-No. Evaluation is required after training, after refresher training and at least every three years.
-
 ### Does a certification from a previous job transfer?
 
 Not automatically. You must evaluate the operator on your trucks and in your plant before you certify them.
