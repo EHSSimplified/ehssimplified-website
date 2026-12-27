@@ -4,8 +4,8 @@ date: 2026-12-27T16:48:00.000Z
 author: Aaron Leff, CSP
 topic: Manufacturing Safety
 summary: Online forklift courses cover only the classroom part. OSHA also
-  requires hands-on practice and an in-person evaluation on your truck. Here's
-  how to train your own operators.
+  requires hands-on training and an in-person evaluation. How to train your own
+  drivers.
 ---
 Not by itself. An online course can cover the classroom part of forklift training. OSHA also requires hands-on practice and an evaluation of each operator, in your workplace, on the truck they will drive ([OSHA eTool](https://www.osha.gov/etools/powered-industrial-trucks/training)). A wallet card from a website doesn't make someone a certified operator. You do.
 
