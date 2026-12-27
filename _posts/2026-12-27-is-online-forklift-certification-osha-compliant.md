@@ -71,6 +71,10 @@ No. Evaluation is required after training, after refresher training and at least
 
 Not automatically. You must evaluate the operator on your trucks and in your plant before you certify them.
 
+### Do forklifts need a daily check?
+
+Yes. Each truck must be examined before it's put in service, at least daily, and after each shift if it runs around the clock. A truck that isn't safe comes out of service until it's fixed ([29 CFR 1910.178](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178)).
+
 ### Does this apply to electric pallet jacks?
 
 Yes. OSHA's forklift standard covers motorized hand trucks, so the same training rules apply ([29 CFR 1910.178](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178)).
