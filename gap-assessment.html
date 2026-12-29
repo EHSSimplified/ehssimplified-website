@@ -230,7 +230,7 @@
       fix:"Inventory chemicals, collect SDSs, label containers and train employees on the written program.", feat:"SDS library + written programs"},
     {id:"loto1", s:"prog", w:3, pen:true, na:true, cite:"29 CFR 1910.147", title:"Lockout/tagout program",
       q:"Do you have a written lockout/tagout program with machine-specific procedures for equipment that gets serviced or cleared?",
-      fix:"Write machine-specific energy control procedures, starting with the equipment that gets cleared most often.", feat:"CSP-approved written programs"},
+      fix:"Write machine-specific energy control procedures, starting with the equipment that gets cleared most often.", feat:"CSP-reviewed written programs"},
     {id:"loto2", s:"prog", w:2, pen:true, na:true, cite:"29 CFR 1910.147(c)(6)", title:"Annual LOTO inspections",
       q:"Is every LOTO procedure inspected at least once a year, with the inspection documented?",
       fix:"Schedule annual periodic inspections and keep the certification on file.", feat:"Inspections + compliance calendar"},
@@ -565,7 +565,7 @@
         '<div class="why"><b>Why this plan:</b> '+r.why.map(esc).join(" ")+'</div>' +
         '<ul><li>'+p.sites+' &middot; '+p.seats+' &middot; unlimited workers</li><li>'+p.csp+' &middot; '+p.resp+'</li>' +
           '<li>Closes your gaps with: '+feats.map(esc).join(", ")+'</li>' +
-          '<li>Programs and training built for your site, and approved by a Certified Safety Professional before you use them</li></ul>' +
+          '<li>Programs and training built for your site, with Certified Safety Professional review and sign-off as advice. You approve the final version</li></ul>' +
         '<div class="ctas">' +
           (r.plan==="Enterprise"
             ? '<a class="btn btn-primary" href="'+LINKS.call+'" target="_blank" rel="noopener">Book a 15-minute call</a><a class="btn btn-ghost" href="'+LINKS.demo+'" target="_blank" rel="noopener">See the demo</a>'
