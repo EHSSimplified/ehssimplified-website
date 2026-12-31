@@ -1,12 +1,12 @@
 ---
-title: "Introducing Agentic EHS: We Draft It, a CSP Checks It"
+title: "Introducing Agentic EHS: We Draft It, a CSP Has Your Back"
 date: 2026-11-22T21:00:00.000Z
 author: Aaron Leff, CSP
 topic: General EHS
 summary: Agentic EHS is new EHS software from EHS Simplified. It drafts your
-  safety programs, training and daily plan, and a CSP checks the work. From $449/month.
+  safety programs, training and daily plan, with a CSP on call to review the work. From $449/month.
 ---
-Today I'm launching Agentic EHS, the new software from EHS Simplified. It drafts your written safety programs, builds your training, plans your inspections and lays out your safety work each morning. A Certified Safety Professional checks the work and is a tap away when you need one. It replaces the EHS Simplified mobile app.
+Today I'm launching Agentic EHS, the new software from EHS Simplified. It drafts your written safety programs, builds your training, plans your inspections and lays out your safety work each morning. A Certified Safety Professional is a tap away to review the work or answer a question. It replaces the EHS Simplified mobile app.
 
 ## Why did I build Agentic EHS?
 
@@ -33,7 +33,7 @@ Workers are always free, and anyone can ask a safety question.
 ## How does it work?
 
 - **Step 1: Tell it about your site.** Answer a few plain-English questions about your work, equipment and chemicals. No safety jargon needed.
-- **Step 2: It drafts, you approve.** Programs, training, checklists and your daily plan are drafted for your site. A CSP reviews the work.
+- **Step 2: It drafts, you approve.** Programs, training, checklists and your daily plan are drafted for your site. Send a program to a CSP for review when you want one.
 - **Step 3: Your team runs it from a phone.** Supervisors and employees do inspections, report hazards and take training on the floor.
 
 ## Is AI safe to use for a safety program?
