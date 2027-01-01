@@ -84,6 +84,6 @@ Possibly not. If your written policy is total evacuation and no extinguishers ar
 
 I've walked a lot of small plants where the training happened but the paperwork didn't. That's a fixable problem.
 
-[Book a 15-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting) and I'll help you sort out what applies. Or take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also [run your training with sign-offs and track every due date](https://www.ehssimplified.com/plans.html), with a CSP checking the work.
+[Book a 15-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting) and I'll help you sort out what applies. Or take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also [run your training with sign-offs and track every due date](https://www.ehssimplified.com/plans.html), with a CSP on call to review the work.
 
 Related: [Do I need a lockout procedure for every machine?](https://www.ehssimplified.com/blog/2026-12-06-do-i-need-a-lockout-procedure-for-every-machine) and [The real cost of skipping new hire safety onboarding](https://www.ehssimplified.com/blog/2026-06-22-the-real-cost-of-skipping-new-hire-safety-onboarding).

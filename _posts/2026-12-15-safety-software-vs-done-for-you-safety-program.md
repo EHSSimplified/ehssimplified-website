@@ -17,7 +17,7 @@ Most options fall into one of two groups.
 
 **Self-serve safety software** gives you the tools: written program templates, training materials, inspection forms, an SDS library, reminders and records in one place. Your team does the work with those tools.
 
-**A done-for-you safety program** does the work with you. The programs get drafted for your site, the training and inspections get scheduled, the records stay current, and an experienced safety professional reviews it and answers your questions. "Done for you" means the legwork, not the decisions: your program and the calls in it stay yours.
+**A done-for-you safety program** does the work with you. The programs get drafted for your site, the training and inspections get scheduled, the records stay current, and an experienced safety professional is on call to review it and answer your questions. "Done for you" means the legwork, not the decisions: your program and the calls in it stay yours.
 
 Both are legitimate. They're built for different plants.
 
@@ -26,7 +26,7 @@ Both are legitimate. They're built for different plants.
 <thead><tr><th style="text-align:left;padding:10px 12px;background:#F3F4F6;border-bottom:2px solid #E5E7EB;"></th><th style="text-align:left;padding:10px 12px;background:#F3F4F6;border-bottom:2px solid #E5E7EB;">Self-serve software</th><th style="text-align:left;padding:10px 12px;background:#F3F4F6;border-bottom:2px solid #E5E7EB;">Done-for-you program</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Who does the work</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Your people</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">The service, with your people</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Who checks it</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Whoever on your team knows safety best</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">A credentialed safety professional</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Who checks it</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Whoever on your team knows safety best</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Your team, with a credentialed safety professional on call</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Works best when</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">You already have a safety person with time</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Safety landed on someone with a full-time job already</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Who makes the decisions</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">You</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">You. The service advises; your team approves</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Main risk</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Nobody has time to use it</td><td style="padding:10px 12px;border-bottom:1px solid #E5E7EB;vertical-align:top;">Less hands-on control, if you want to do it all yourself</td></tr>
@@ -73,7 +73,7 @@ A Certified Safety Professional (CSP) has passed a board exam and has years of p
 This is why I built EHS Simplified the way I did. I've spent over 20 years working in safety inside manufacturing plants, and I hold the CSP. Every plan has an experienced safety pro behind it.
 
 - **Our Agentic EHS software does the day-to-day work.** It drafts written programs for your site, runs training with sign-offs, schedules inspections and keeps your logs and calendar current.
-- **A CSP checks it and advises.** Every plan includes CSP time every month, and you can send a question to a CSP from any screen.
+- **A CSP has your back.** Every plan includes CSP time every month for reviews and advice, and you can send a question to a CSP from any screen.
 - **You make the call.** Nothing goes live until someone on your team approves it. It's your program, with expert help behind it.
 - **One monthly price.** Plans run from $449 to $1,695 a month. Workers are always free.
 

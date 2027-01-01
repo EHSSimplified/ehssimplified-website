@@ -79,6 +79,6 @@ Yes. OSHA's forklift standard covers motorized hand trucks, so the same training
 
 Most small plants are one roster check away from fixing this. I'm happy to help you start.
 
-[Book a 15-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting) or take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also [track every operator's evaluation date and flag who's due](https://www.ehssimplified.com/plans.html), with a CSP checking the program.
+[Book a 15-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting) or take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also [track every operator's evaluation date and flag who's due](https://www.ehssimplified.com/plans.html), with a CSP on call to review your program.
 
 Related: [What OSHA training is required every year?](https://www.ehssimplified.com/blog/2026-12-13-what-osha-training-is-required-every-year) and [Is a propane forklift safe indoors in winter?](https://www.ehssimplified.com/blog/2026-11-29-propane-forklift-indoors-winter-carbon-monoxide)

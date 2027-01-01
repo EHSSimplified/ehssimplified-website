@@ -77,12 +77,12 @@ The bigger cost is what gets missed. OSHA's maximum penalty for a serious violat
 
 ## Where EHS Simplified fits
 
-I built EHS Simplified for the plant that needs real safety expertise but not a full-time hire. It's a done-for-you option: our Agentic EHS software handles the day-to-day safety legwork, a Certified Safety Professional checks it and answers your questions, and your team makes the final calls.
+I built EHS Simplified for the plant that needs real safety expertise but not a full-time hire. It's a done-for-you option: our Agentic EHS software handles the day-to-day safety legwork, a Certified Safety Professional is on call to review it and answer your questions, and your team makes the final calls.
 
 Here's what that looks like in practice:
 
 - **The software does the paperwork.** It drafts written programs for your site, runs training with sign-offs, schedules inspections and keeps your injury logs and compliance calendar current.
-- **A CSP checks the work.** Every plan includes CSP time each month, and you can send a question to a CSP from any screen.
+- **A CSP has your back.** Every plan includes CSP time each month for reviews, and you can send a question to a CSP from any screen.
 - **One monthly price.** Plans run from $449 to $1,695 a month, with no full-time salary, no benefits and no recruiting. Workers are always free.
 
 To be fair about it: this is a remote service. If your plant needs someone physically on the floor every day, a full-time hire or an on-site fractional manager is the better fit. On-site visits are available from us, but they're quoted separately.

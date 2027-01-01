@@ -1,5 +1,5 @@
 # EHS Simplified — home of Agentic EHS
-> CSP-led safety for leaders who got handed safety on top of their day job. Agentic EHS is EHS software that drafts written safety programs, training, inspections and a daily safety plan, with a Certified Safety Professional (CSP) checking the work and on call. Plans from $449/month, all software included, 14-day free trial.
+> CSP-led safety for leaders who got handed safety on top of their day job. Agentic EHS is EHS software that drafts written safety programs, training, inspections and a daily safety plan, with a Certified Safety Professional (CSP) on call to review the work. Plans from $449/month, all software included, 14-day free trial.
 
 Last updated: 2026-12-20
 
@@ -21,7 +21,7 @@ EHS Simplified, LLC is led by Aaron Leff, CSP (over 20 years in EHS). Its softwa
 - [What Does EHS Management Cost for a Small Manufacturer?](https://www.ehssimplified.com/blog/2026-12-08-what-does-ehs-management-cost-for-a-small-manufacturer)
 - [Do I Need a Lockout Procedure for Every Machine?](https://www.ehssimplified.com/blog/2026-12-06-do-i-need-a-lockout-procedure-for-every-machine)
 - [Is a Propane Forklift Safe Indoors in Winter?](https://www.ehssimplified.com/blog/2026-11-29-propane-forklift-indoors-winter-carbon-monoxide)
-- [Introducing Agentic EHS: We Draft It, a CSP Checks It](https://www.ehssimplified.com/blog/2026-11-22-introducing-agentic-ehs)
+- [Introducing Agentic EHS: We Draft It, a CSP Has Your Back](https://www.ehssimplified.com/blog/2026-11-22-introducing-agentic-ehs)
 - [Do I Need an OSHA 300 Log? Feb 1 Guide for Small Shops](https://www.ehssimplified.com/blog/2026-11-22-do-i-need-an-osha-300-log-feb-1-guide-for-small-shops)
 - [HazCom Deadline Nov 20: What Small Shops Must Do](https://www.ehssimplified.com/blog/2026-10-28-hazcom-deadline-nov-20-what-small-shops-must-do)
 - [Why We Really Break the Rules (And What It's Costing All of Us)](https://www.ehssimplified.com/blog/2026-08-31-why-we-really-break-the-rules-and-what-its-costing-all-of-us)
@@ -38,7 +38,7 @@ EHS Simplified, LLC is led by Aaron Leff, CSP (over 20 years in EHS). Its softwa
 - [Why I Built EHS Simplified (And Why It Matters for Your Business)](https://www.ehssimplified.com/blog/2026-05-14-why-i-built-ehs-simplified-and-why-it-matters-for-your-business)
 
 ## What Agentic EHS Does
-- Drafts written safety programs for the customer's site; a CSP reviews and advises, and the customer approves
+- Drafts written safety programs for the customer's site; a CSP reviews and advises on request, using the plan's CSP time, and the customer approves
 - Builds employee training with pictures, quizzes, sign-offs and records
 - "My day": lays out each morning's safety work, desk work and floor work
 - Inspections, hazard and close-call reporting, and corrective actions

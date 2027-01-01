@@ -83,6 +83,6 @@ OSHA's general rule doesn't set a schedule. A quick operator check every shift p
 
 A guarding walk is quick to do and easy to put off. I'm happy to help you start.
 
-[Book a 15-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting) or take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also [schedule your guarding inspections and track every fix](https://www.ehssimplified.com/plans.html), with a CSP checking the work.
+[Book a 15-minute call](https://calendly.com/aaron-leff-ehssimplified/15-minute-meeting) or take the free [EHS gap assessment](https://www.ehssimplified.com/gap-assessment.html). Agentic EHS can also [schedule your guarding inspections and track every fix](https://www.ehssimplified.com/plans.html), with a CSP on call to review the work.
 
 Related: [What OSHA training is required every year?](https://www.ehssimplified.com/blog/2026-12-13-what-osha-training-is-required-every-year) and [What does EHS management cost for a small manufacturer?](https://www.ehssimplified.com/blog/2026-12-08-what-does-ehs-management-cost-for-a-small-manufacturer)
